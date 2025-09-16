@@ -1,3 +1,9 @@
-1 n=int(input("Enter NUmerator: "))
-2 d=int(input("Enter denominator: "))
-3 print(n/d)
+#!/usr/bin/env python
+
+n=int(input("Enter NUmerator: "))
+d=int(input("Enter denominator: "))
+print(n/d)
+if d == 0:
+    print("Error: Cannot divide by zero")
+else:
+    print("Result:", n / d)
