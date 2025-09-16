@@ -1,4 +1,4 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3 # update our shebang to python3
 
 n=int(input("Enter NUmerator: "))
 d=int(input("Enter denominator: "))
